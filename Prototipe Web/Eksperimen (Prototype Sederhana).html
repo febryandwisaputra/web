@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janji Jiwa - Kopi Premium Nusantara</title>
+    <!-- Mengganti font dengan font elegan dan modern: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* Reset dan Pengaturan Dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            /* Guliran halus saat mengklik tautan */
+        }
+
+        body {
+            margin: 0;
+            /* Menggunakan font elegan dan modern Inter */
+            font-family: 'Inter', sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+            transition: all 0.3s ease;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px 0;
+            text-align: center;
+
+        }
+
+        /* Header (Kode Asli Tidak Diubah) */
+        .header-utama {
+            background-color: rgba(0, 0, 0, 0.4);
+            /* transparan */
+            backdrop-filter: blur(6px);
+            transition: all 0.3s ease;
+            /* Warna transparan untuk efek saat digulir */
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+            /* Transisi untuk efek gulir */
+            border-bottom: 1px solid #eee;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            /* Bayangan default */
+        }
+
+        .header-utama.scrolled {
+            /* Kelas untuk header saat digulir */
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            background-color: rgba(255, 255, 255, 0.98);
+        }
+
+        .header-utama .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 50px;
+            /* Ukuran logo sedikit lebih besar */
+            width: auto;
+        }
+
+        .navigasi-utama ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .navigasi-utama a {
+            text-decoration: none;
+            color: #141111;
+            font-weight: 600;
+            /* Gunakan berat font yang tersedia */
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .navigasi-utama a:hover {
+            color: #d62828;
+            /* Warna hover merah */
+        }
+
+        /* Garis bawah animasi untuk navigasi */
+        .navigasi-utama a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: #d62828;
+            transition: width 0.3s ease;
+        }
+
+        .navigasi-utama a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section (Kode Asli Tidak Diubah) */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            /* Ganti URL gambar latar dengan gambar lokal */
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('header_janjijiwa.jpg') no-repeat center center/cover;
+            color: white;
+            margin-top: 80px;
+            padding-top: calc(60px + 2vw);
+            /* Sesuaikan dengan tinggi header */
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            /* Gunakan berat font yang tersedia */
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #d62828;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            /* Tombol bulat */
+            font-weight: 600;
+            /* Gunakan berat font yang tersedia */
+            transition: all 0.3s ease;
+            border: 2px solid #d62828;
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: #d62828;
+            transform: translateY(-3px);
+            /* Efek angkat */
+            box-shadow: 0 10px 20px rgba(214, 40, 40, 0.2);
+        }
+
+        /* Section About (Kode Asli Tidak Diubah) */
+        .section-about {
+            padding: 100px 0;
+            /* Tambah padding atas bawah */
+            background-color: #fff;
+        }
+
+        .about-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about-gambar {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 10px;
+            /* Sudut gambar membulat */
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-gambar img {
+            transition: transform 0.5s ease;
+            /* Transisi zoom */
+        }
+
+        .about-gambar img:hover {
+            transform: scale(1.05);
+            /* Zoom sedikit saat hover */
+        }
+
+        .about-teks {
+            flex: 1.5;
+            min-width: 300px;
+        }
+
+        .about-teks h2 {
+            font-size: 2.5rem;
+            color: #d62828;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            /* Gunakan berat font yang tersedia */
+        }
+
+        .about-teks h3 {
+            font-size: 1.5rem;
+            color: #333;
+            margin: 1.5rem 0 0.5rem 0;
+            font-weight: 600;
+            /* Gunakan berat font yang tersedia */
+        }
+
+        .about-teks p {
+            margin-bottom: 1rem;
+        }
+
+        /* Section Gallery (Kode Asli Tidak Diubah) */
+        .section-gallery {
+            padding: 80px 0;
+            background-color: #f0f0f0;
+        }
+
+        .section-gallery h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #333;
+            font-weight: 700;
+            /* Gunakan berat font yang tersedia */
+        }
+
+
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            /* Responsif otomatis */
+            gap: 20px;
+        }
+
+        /* ===== PERUBAHAN CSS GALERI (Opsi 1 & 3) ===== */
+        .gallery-item {
+            position: relative; /* BARU: Untuk figcaption */
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            /* Angkat item saat hover */
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+            cursor: pointer; /* BARU: Kursor tangan */
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+            /* Zoom gambar saat hover item */
+        }
+        
+        /* CSS BARU (Opsi 1: Figcaption Hover) */
+        .gallery-item figcaption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 0.9rem;
+            /* Sembunyikan dan siapkan transisi */
+            transform: translateY(100%);
+            opacity: 0;
+            transition: all 0.4s ease;
+            pointer-events: none; /* Agar tidak mengganggu klik gambar */
+        }
+
+        .gallery-item:hover figcaption {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* CSS BARU (Opsi 3: Lightbox Pop-up) */
+        .lightbox {
+            display: none; /* Sembunyi */
+            position: fixed;
+            z-index: 2000; /* Di atas segalanya */
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            /* Perubahan: Menggunakan flex untuk center */
+            justify-content: center;
+            align-items: center;
+        }
+
+        .lightbox-content {
+            max-width: 90%; /* Responsif di mobile */
+            max-height: 80%; /* Responsif di mobile */
+            animation: zoom 0.3s ease;
+        }
+
+        @keyframes zoom {
+            from {transform: scale(0.5);}
+            to {transform: scale(1);}
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+        .lightbox-close:hover {
+            color: #d62828; /* Warna merah saat hover */
+        }
+        /* ===== AKHIR PERUBAHAN CSS ===== */
+
+
+        /* Footer (Kode Asli Tidak Diubah) */
+        .footer-utama {
+            background-color: #2c2c2c;
+            color: #ccc;
+            padding: 60px 0 20px 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            text-align: left;
+        }
+
+        .footer-kolom h4 {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            color: #fff;
+            position: relative;
+            font-weight: 600;
+            /* Gunakan berat font yang tersedia */
+        }
+
+        .footer-kolom h4::after {
+            /* Garis bawah untuk judul footer */
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 50px;
+            height: 2px;
+            background-color: #d62828;
+        }
+
+        .footer-kolom p,
+        .footer-kolom a {
+            font-size: 0.95rem;
+            color: #aaa;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-kolom a:hover {
+            color: #fff;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .social-icons a {
+            display: inline-block;
+            color: #aaa;
+            font-size: 1.2rem;
+            transition: color 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            color: #d62828;
+        }
+
+        .app-links img {
+            height: 40px;
+            width: auto;
+            display: inline-block;
+            margin-right: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .app-links img:hover {
+            transform: scale(1.05);
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #d8cfcf;
+            font-size: 0.9rem;
+            color: #ffffff;
+        }
+
+        /* Tombol Scroll to Top (Kode Asli Tidak Diubah) */
+        #scrollToTopBtn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background-color: #d62828;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+            z-index: 999;
+        }
+
+        #scrollToTopBtn.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        #scrollToTopBtn:hover {
+            background-color: #b71c1c;
+            transform: translateY(-3px);
+        }
+
+        /* Media Query Tablet (Kode Asli Tidak Diubah) */
+        @media (max-width: 1024px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+
+            .about-wrapper {
+                flex-direction: column;
+            }
+
+            .about-gambar,
+            .about-teks {
+                width: 100%;
+            }
+        }
+
+        /* Media Query Mobile (Kode Asli Tidak Diubah) */
+        @media (max-width: 768px) {
+            .header-utama .container {
+                flex-direction: column;
+                gap: 15px;
+                padding: 10px 0;
+            }
+
+            .navigasi-utama ul {
+                gap: 15px;
+                font-size: 0.9rem;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .section-about,
+            .section-gallery {
+                padding: 60px 0;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Toggle Mode (Kode Asli Tidak Diubah) */
+        .toggle-mode {
+            position: center;
+            margin-top: 100px;
+        }
+
+        button {
+            margin-top: 5px;
+            padding: 6px 10px;
+            border: none;
+            background-color: #666262;
+            color: #fff;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        button:hover {
+            opacity: 0.2;
+        }
+
+        /* Dark Mode (Kode Asli Tidak Diubah) */
+        body.dark-mode {
+            background-color: #121212;
+            color: #f1f1f1;
+        }
+
+        body.dark-mode .header-utama {
+            background-color: rgba(30, 30, 30, 0.95);
+            border-bottom: 1px solid #333;
+            box-shadow: 0 2px 10px rgba(255, 255, 255, 0.05);
+        }
+
+        body.dark-mode .navigasi-utama a {
+            color: #ddd;
+        }
+
+        body.dark-mode .navigasi-utama a:hover {
+            color: #ffb703;
+        }
+
+        body.dark-mode .section-about {
+            background-color: #1e1e1e;
+        }
+
+        body.dark-mode .section-gallery {
+            background-color: #2a2a2a;
+        }
+
+        body.dark-mode .footer-utama {
+            background-color: #111;
+            color: #ccc;
+        }
+
+        body.dark-mode button {
+            background-color: rgba(0, 0, 0, 0.6);
+            /* sedikit lebih gelap dan transparan */
+            backdrop-filter: blur(8px);
+        }
+
+        .header-utama,
+        .section-about,
+        .section-gallery,
+        .footer-utama {
+            transition: background-color 0.4s ease, color 0.4s ease;
+        }
+
+        body.dark-mode .gallery-warna {
+            color: rgba(255, 255, 255, 0.85) !important;
+            transition: color 0.3s ease;
+        }
+
+
+
+        body.dark-mode h3,
+        body.dark-mode .section-title {
+            color: rgba(255, 255, 255, 0.85);
+            transition: color 0.3s ease;
+        }
+
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            /* 🔥 ini yang bikin sejajar vertikal */
+            padding: 10px 50px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            margin: 0;
+            padding: 0;
+        }
+
+        #toggle-mode {
+            background-color: rgba(0, 0, 0, 0.6);
+            border: 1px solid #fff;
+            color: #f1f1f1;
+            border-radius: 8px;
+            padding: 5px 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        body:not(.dark-mode) #toggle-mode {
+            background-color: rgba(200, 200, 200, 0.6);
+            border: 1px solid #333;
+            color: #333;
+        }
+
+        body.dark-mode #toggle-mode {
+            background-color: rgba(0, 0, 0, 0.8);
+            color: #ffcc66;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header-utama">
+        <div class="container">
+            <div class="logo">
+                <img src="logo-janji-jiwa.png" alt="Logo Janji Jiwa">
+            </div>
+            <nav class="navigasi-utama">
+                <ul>
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#gallery">Galeri</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                    <button id="toggle-mode"><i class="fa-solid fa-moon"></i></button>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Janji Jiwa: Kopi Premium Nusantara</h1>
+                <p>Pengalaman kopi yang otentik, segar, dan menghubungkan dari petani hingga cangkir Anda.</p>
+                <a href="#about" class="btn">Jelajahi Cerita Kami</a>
+            </div>
+        </section>
+
+        <section id="about" class="section-about">
+            <div class="container">
+                <div class="about-wrapper">
+                    <div class="about-gambar">
+                        <img src="about-janjijiwa.jpg" alt="Tentang Janji Jiwa">
+                    </div>
+                    <article class="about-teks">
+                        <h2>About Janji Jiwa</h2>
+                        <h3>Our Story</h3>
+                        <p>In recent years, Indonesia has seen a rapid rise in coffee culture... We set out to create
+                            something different: a creative, accessible Grab & Go coffee experience...</p>
+                        <h3>Farm-to-Cup Excellence</h3>
+                        <p>At the core of Janji Jiwa is a simple belief: great coffee starts at the source. We proudly
+                            partner with some of Indonesia’s finest coffee farmers...</p>
+                        <a href="#contact" class="btn">Kunjungi Kami</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section-gallery">
+            <div class="container">
+                <h2 class="gallery-warna">Gallery</h2>
+                <div class="gallery-grid">
+                    <!-- ===== PERUBAHAN HTML GALERI (Opsi 1) ===== -->
+                    <figure class="gallery-item">
+                        <img src="brand-gallery-1.jpg" alt="Gallery 1 - Barista">
+                        <figcaption>Proses Kopi Barista</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="brand-gallery-2.jpg" alt="Gallery 2 - Interior">
+                        <figcaption>Interior Kedai Nyaman</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="brand-gallery-3.jpg" alt="Gallery 3 - Biji Kopi">
+                        <figcaption>Biji Kopi Pilihan</figcaption>
+                    </figure>
+                    <!-- ===== AKHIR PERUBAHAN HTML ===== -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer-utama">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-kolom">
+                    <h4>Janji Jiwa</h4>
+                    <p>Menyajikan kopi premium dari perkebunan terbaik Nusantara langsung ke tangan Anda.</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/lifeatjanjijiwa/" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/c/JiwaGroup/about" target="_blank"><i
+                                class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-kolom">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Beranda</a>
+                    <a href="#about">Tentang Kami</a>
+                    <a href="#gallery">Galeri</a>
+                    <a href="#contact">Kontak</a>
+                </div>
+                <div class="footer-kolom">
+                    <h4>Layanan</h4>
+                    <a href="#">Pesanan Online</a>
+                    <a href="#">Berlangganan</a>
+                    <a href="#">Pengiriman</a>
+                    <a href="#">FAQ</a>
+                </div>
+                <div class="footer-kolom">
+                    <h4>JIWA+ App</h4>
+                    <p>Unduh aplikasi kami untuk pengalaman terbaik dan penawaran eksklusif.</p>
+                    <div class="app-links">
+                        <a href="#" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg"
+                                alt="Download on the App Store" style="height: 40px;">
+                        </a>
+                        <a href="#" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                                alt="Get it on Google Play" style="height: 40px;">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 Jiwa Group. Hak Cipta Dilindungi.
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollToTopBtn" title="Kembali ke atas"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- ===== HTML BARU (Opsi 3: Lightbox Pop-up) ===== -->
+    <div id="lightbox-modal" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <script>
+        // (KODE ASLI SCROLL-TO-TOP & HEADER - TIDAK DIUBAH)
+        const scrollToTopBtn = document.getElementById("scrollToTopBtn");
+
+        window.onscroll = function () {
+            // Fungsi untuk header saat digulir
+            const header = document.querySelector('.header-utama');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+
+            // Fungsi untuk tombol scroll-to-top
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollToTopBtn.classList.add('visible');
+            } else {
+                scrollToTopBtn.classList.remove('visible');
+            }
+        };
+
+        scrollToTopBtn.addEventListener('click', function () {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // (KODE ASLI DARK MODE - TIDAK DIUBAH)
+        const toggleBtn = document.getElementById("toggle-mode");
+        const body = document.body;
+
+        if (localStorage.getItem("darkMode") === "true") {
+            body.classList.add("dark-mode");
+            toggleBtn.innerHTML = '<i class="fa-solid fa-sun"></i>'; // Icon matahari
+        } else {
+            toggleBtn.innerHTML = '<i class="fa-solid fa-moon"></i>'; // Icon bulan
+        }
+
+        toggleBtn.addEventListener("click", () => {
+            body.classList.toggle("dark-mode");
+
+            if (body.classList.contains("dark-mode")) {
+                localStorage.setItem("darkMode", "true");
+                toggleBtn.innerHTML = '<i class="fa-solid fa-sun"></i>'; // Icon matahari
+            } else {
+                localStorage.setItem("darkMode", "false");
+                toggleBtn.innerHTML = '<i class="fa-solid fa-moon"></i>'; // Icon bulan
+            }
+        });
+
+        // ===== SCRIPT BARU (Opsi 3: Lightbox Pop-up) =====
+        
+        // Ambil semua elemen yang kita butuhkan
+        const galleryImages = document.querySelectorAll('.gallery-item img');
+        const modal = document.getElementById('lightbox-modal');
+        const modalImg = document.getElementById('lightbox-img');
+        const closeModal = document.querySelector('.lightbox-close');
+
+        // Tambahkan event listener ke setiap gambar di galeri
+        galleryImages.forEach(img => {
+            img.addEventListener('click', () => {
+                modal.style.display = "flex"; // Tampilkan modal
+                modalImg.src = img.src; // Masukkan gambar yg diklik ke modal
+                modalImg.alt = img.alt; // Salin alt text juga
+            });
+        });
+
+        // Fungsi untuk menutup modal
+        const closeLightbox = () => {
+             modal.style.display = "none"; // Sembunyikan modal
+        }
+
+        // Event listener untuk tombol 'X'
+        closeModal.addEventListener('click', closeLightbox);
+
+        // Event listener untuk klik di latar belakang (di luar gambar)
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) { // Pastikan yg diklik adalah latar, bukan gambar
+                closeLightbox();
+            }
+        });
+        
+    </script>
+</body>
+</html>

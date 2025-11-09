@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="utf-8">
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="description"
+    content="PT Luna Boga Narayan">
+  <meta name="msapplication-TileColor" content="#0d2b7d">
+  <link rel="shortcut icon"
+    href="//jiwagroup.com/media/img/logo-1625824643Favicon.png" />
+
+  <meta property="og:url" content="//jiwagroup.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title"
+    content="JIWA GROUP" />
+  <meta property="og:description"
+    content="PT Luna Boga Narayan" />
+  <meta property="og:image"
+    content="//jiwagroup.com/media/img/og-1699855796og-1624864780Jiwa-Group-logo.png" />
+
+
+  <title>JIWA GROUP  </title>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@400;700&display=swap" rel="stylesheet">
+  <link
+    href="//jiwagroup.com/assets/css/style.css?123"
+    rel="stylesheet" type="text/css">
+  <link
+    href="//jiwagroup.com/assets/css/slide.css?1"
+    rel="stylesheet" type="text/css">
+  <script type="text/javascript" language="javascript"
+    src="//jiwagroup.com/assets/js/jquery-1.9.1.min.js">
+  </script>
+  <script type="text/javascript" language="javascript"
+    src="//jiwagroup.com/assets/js/splide.min.js">
+  </script>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-96079989-7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'UA-96079989-7');
+  </script>
+  <meta name="facebook-domain-verification" content="qsmuww6fbukoqdya83qr4n9ci1n0sd" />
+
+
+</head><header id="header">
+    <div class="container">
+        <a href="//jiwagroup.com/en"
+            class="logo-mobile"><img
+                src="//jiwagroup.com/assets/img/Jiwa-Group-Logo_JJ-PURPLE.png"
+                alt=""></a>
+        <div class="nav-mobile">
+            <a href="//jiwagroup.com/en"
+                class="logo-mobile"><img
+                    src="//jiwagroup.com/assets/img/Jiwa-Group-Logo_JJ-PURPLE.png"
+                    alt=""></a>
+            <ul class="nav1">
+                <li>
+                    <a href="#" class="sub">BRAND</a>
+                    <div class="submenu">
+                        <a
+                            href="//jiwagroup.com/en/brand/jiwagroup">Jiwa
+                            Group</a>
+                        <!-- <a href="//jiwagroup.com/en/brand/partner">Brand
+                        Partner</a> -->
+                    </div>
+                </li>
+                <li>
+                    <a
+                        href="//jiwagroup.com/en/jiwaplus">JIWA+</a>
+                </li>
+                <!-- <li>
+                    <a
+                        href="<?php// echo base_url($this->config->config['language'].'/shop');?>">SHOP</a>
+                </li> -->
+            </ul>
+            <a href="//jiwagroup.com/en"
+                class="logo"><img
+                    src="//jiwagroup.com/assets/img/Jiwa-Group-Logo_JJ-PURPLE.png"
+                    alt=""></a>
+            <ul class="nav2">
+                <li>
+                    <a href="#" class="sub">CORPORATE</a>
+                    <div class="submenu">
+                        <a
+                            href="//jiwagroup.com/en/corporate/aboutus">About
+                            us</a>
+                        <a
+                            href="//jiwagroup.com/en/corporate/career">Career</a>
+                        <a
+                            href="//jiwagroup.com/en/corporate/contact">Contact</a>
+                        <a 
+                            href="//jiwagroup.com/en/corporate/csr">ESG</a>
+                    </div>
+                </li>
+                <li>
+                    <a href="#" class="sub">CONTACT US</a>
+                    <div class="submenu">
+                        <a
+                            href="//jiwagroup.com/en/partnership/licensing">Brand
+                            Licensing</a>
+                        <a
+                            href="//jiwagroup.com/en/partnership/location">Big Order</a>
+                        <!-- <a href="//jiwagroup.com/en/partnership/brand">Brand
+                        Partnership</a> -->
+                    </div>
+                </li>
+                <li>
+                    <a href="#" class="sub">ACCOUNT</a>
+                    <div class="submenu subbox">
+                        <span< /span>Login to
+                            <a href="https://app.openmyportal.com/customer/" class="box" target="_blank">Portal Partner</a>
+                            <a href="https://portal.jiwa.app/login" class="box" target="_blank">JILID+ PORTAL</a>
+                    </div>
+                </li>
+            </ul>
+            <div class="sosmed">
+                <div>
+                    <strong>Follow us on</strong>
+                </div>
+                <div class="col4 mcol6">
+                    <a href="" target="_blank" class="btn-more btn-more-inline btn-more-icon">
+                            <img src="//jiwagroup.com/assets/img/icon-yt.svg" alt="">
+                            Youtube
+                        </a>                </div>
+                <div class="col4 mcol6">
+                    <a href="" target="_blank" class="btn-more btn-more-inline btn-more-icon">
+                            <img src="//jiwagroup.com/assets/img/icon-ig.svg" alt="">
+                            Instagram
+                        </a>                </div>
+            </div>
+        </div>
+
+        <div class="lang">
+            
+            <a href="//jiwagroup.com/id/brand/detail/1/JanjiJiwa/"
+                class="id "><img
+                    src="//jiwagroup.com/assets/img/lang-id.png"
+                    alt=""></a>
+            <span>| </span>
+            <a href="//jiwagroup.com/en/brand/detail/1/JanjiJiwa/"
+                class="en active"><img
+                    src="//jiwagroup.com/assets/img/lang-en.png"
+                    alt=""></a>
+        </div>
+    </div>
+    <div id="menu_" class="menu_show menu_close">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+<div class="artikel-detail artikel-detail-full-bg">
+    <div class="container_reg">
+        <div class="flex align-items-center">
+            <div class="col7 mcol12">
+                <img src="//jiwagroup.com/media/brand/brand_logo-1755753931Janji-Jiwa-Logo-Expressive-Red.png" alt="" height="80">                <p>Your daily pick for good coffee and even better vibes.​
+                </p>
+                <div class="row-flex count-content">
+                                    </div>
+            </div>
+            <div class="col5 mcol12">
+                <img src="//jiwagroup.com/media/brand/brand_header-1624961826Image-Header_JJ.jpg" alt="" width="100%">            </div>
+        </div>
+        <div class="clearfix"></div>
+    </div>
+</div>
+<div class="container">
+    <div class="flex justify-space-between section">
+        <div class="col5 mcol12">
+            <img src="//jiwagroup.com/media/brand/brand-1625040172Image-Content_JJ.jpg"
+                alt="" width="100%">
+        </div>
+        <div class="col6 mcol12">
+            <div class="title-box">
+                <div class="head">About Janji Jiwa                </div>
+                <p style="text-align: justify;"><strong>Our Story​</strong><br /><br />In recent years, Indonesia has seen a rapid rise in coffee culture, from global chains to local independents. When Janji Jiwa launched in 2018, we knew we had to offer more than just good coffee. We set out to create something different: a creative, accessible Grab &amp; Go coffee experience that is rooted in local tastes and community spirit.​<br /><br />Janji Jiwa was built as the people&rsquo;s coffee shop, a place where everyone feels welcome, where quality meets convenience, and where creativity is always part of the menu.​</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;"><strong>​Farm-to-Cup Excellence​</strong></p>
+<p style="text-align: justify;">At the core of Janji Jiwa is a simple belief: great coffee starts at the source. We proudly partner with some of Indonesia&rsquo;s finest coffee farmers to build a direct, transparent, and sustainable farm-to-cup supply chain.​</p>
+<p style="text-align: justify;">This approach empowers farmers with reliable, long-term income and rewards our customers with consistent, high-quality beans served fresh every time. The result is exceptional coffee at honest prices, a signature standard that keeps people coming back, cup after cup.​</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;"><strong>​Fueling Exciting Everyday Moments​</strong></p>
+<p style="text-align: justify;">We believe that good coffee is just the beginning. What truly matters is how it fits into your life; in the small pauses, the sudden breakthroughs, the unplanned meetups, or the quiet moments you steal for yourself.​</p>
+<p style="text-align: justify;">Janji Jiwa exists to bring excitement to the everyday. Not through big gestures, but through thoughtful details: the consistency of your favorite cup, the warm smile from your barista, the comfort of a space that just feels right.​</p>
+<p style="text-align: justify;">Every visit is a chance to recharge, reconnect, and rediscover what makes your day uniquely yours. Because life doesn&rsquo;t need to be grand to feel good, it just needs the right vibes, in the right place, at the right time.​</p>            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="title-section-row">
+        <div class="main">
+            <h2>Gallery             </h2>
+            <p>            </p>
+        </div>
+    </div>
+</div>
+<br>
+
+<div class="splide slide-splide slide_video" id="slide_galery">
+    <div class="splide__track">
+        <ul class="splide__list">
+            <li class="splide__slide">
+				<a class="card-video" href="//jiwagroup.com/media/gallery/brand-1625017995JJ_1.jpg" data-fancybox="images"  style="overflow:hidden;">
+					<div class="box_img">
+						<div class="img_con">
+						    <img src="//jiwagroup.com/media/gallery/brand-1625017995JJ_1.jpg" alt="">
+						</div>
+					</div>
+				</a>
+			</li><li class="splide__slide">
+				<a class="card-video" href="//jiwagroup.com/media/gallery/brand-1625018049JJ_7.jpg" data-fancybox="images"  style="overflow:hidden;">
+					<div class="box_img">
+						<div class="img_con">
+						    <img src="//jiwagroup.com/media/gallery/brand-1625018049JJ_7.jpg" alt="">
+						</div>
+					</div>
+				</a>
+			</li><li class="splide__slide">
+				<a class="card-video" href="//jiwagroup.com/media/gallery/brandgallery-1625018082JJ_4.jpg" data-fancybox="images"  style="overflow:hidden;">
+					<div class="box_img">
+						<div class="img_con">
+						    <img src="//jiwagroup.com/media/gallery/brandgallery-1625018082JJ_4.jpg" alt="">
+						</div>
+					</div>
+				</a>
+			</li>        </ul>
+    </div>
+    <div class="splide__arrows arrow_top_right">
+        <button class="splide__arrow splide__arrow--prev"><img
+                src="//jiwagroup.com/assets/img/arrow-left.png"></button>
+        <button class="splide__arrow splide__arrow--next"><img
+                src="//jiwagroup.com/assets/img/arrow-right.png"></button>
+    </div>
+</div>
+
+<br><br><br>
+<div class="container">
+    <div class="title-section-row">
+        <div class="main">
+            <h2>Special Deal!                Janji Jiwa            </h2>
+            <p>            </p>
+        </div>
+    </div>
+</div>
+<br>
+
+<div class="splide slide-splide slide_video" id="slide_deal">
+    <div class="splide__track">
+        <ul class="splide__list">
+            <li class="splide__slide">
+				<a class="card-video " href="">
+					<div class="link_hl rounded">
+						<img src="//jiwagroup.com/media/banner/deal-1698906291Deals-Promo-Ojol_Gadis-Kretek.jpg" alt="">
+					</div>
+				</a>
+			</li><li class="splide__slide">
+				<a class="card-video " href="">
+					<div class="link_hl rounded">
+						<img src="//jiwagroup.com/media/banner/deal-1725853470JJxGemini_DealsPromoOjol-1536x512.jpg" alt="">
+					</div>
+				</a>
+			</li><li class="splide__slide">
+				<a class="card-video " href="">
+					<div class="link_hl rounded">
+						<img src="//jiwagroup.com/media/banner/deal-1736215887Deals-Promo-Ojol-KSH_hires.jpg" alt="">
+					</div>
+				</a>
+			</li><li class="splide__slide">
+				<a class="card-video " href="">
+					<div class="link_hl rounded">
+						<img src="//jiwagroup.com/media/banner/deal-1737344532CreamyEggTruffle_DealsPromo_1536-x-512.jpg" alt="">
+					</div>
+				</a>
+			</li><li class="splide__slide">
+				<a class="card-video " href="">
+					<div class="link_hl rounded">
+						<img src="//jiwagroup.com/media/banner/deal-1739760678JasmineBerry_DealsPromo_1536-x-512.jpg" alt="">
+					</div>
+				</a>
+			</li><li class="splide__slide">
+				<a class="card-video " href="">
+					<div class="link_hl rounded">
+						<img src="//jiwagroup.com/media/banner/deal-1746413191SummerSeries_DealsPromo_1536-x-512.jpg" alt="">
+					</div>
+				</a>
+			</li><li class="splide__slide">
+				<a class="card-video " href="">
+					<div class="link_hl rounded">
+						<img src="//jiwagroup.com/media/banner/deal-1747623375LiteToast_DealsPromo_1536-x-512.jpg" alt="">
+					</div>
+				</a>
+			</li>        </ul>
+    </div>
+    <div class="splide__arrows arrow_top_right">
+        <button class="splide__arrow splide__arrow--prev"><img
+                src="//jiwagroup.com/assets/img/arrow-left.png"></button>
+        <button class="splide__arrow splide__arrow--next"><img
+                src="//jiwagroup.com/assets/img/arrow-right.png"></button>
+    </div>
+</div>
+
+<div class="container">
+    <div class="title-section">
+        <h2>About Other Brands!        </h2>
+        <p>        </p>
+    </div>
+    <div class="flex justify-content-md-center">
+        
+                <div class="card-brand col3 mcol12">
+                    <div class="box_img ratio2_1">
+                        <div class="img_con">
+                        <img src="//jiwagroup.com/media/brand/brand_logo-1755780479Asset-4.png" alt="">
+                        </div>
+                    </div>
+                    <h3>Kopi Sejuta Jiwa</h3>
+                    <div class="desc">Great coffee on a cart, good vibes on the go.​</div>
+                    <a href="//jiwagroup.com/en/brand/detail/18/KopiSejutaJiwa" class="btn-detail">SEE DETAIL</a>
+                </div>
+                <div class="card-brand col3 mcol12">
+                    <div class="box_img ratio2_1">
+                        <div class="img_con">
+                        <img src="//jiwagroup.com/media/brand/brand_logo-1755754344Janji-Jiwa-Culture-Logo-Expressive-Red.png" alt="">
+                        </div>
+                    </div>
+                    <h3>Janji Jiwa Culture</h3>
+                    <div class="desc">Your lifestyle space for coffee, community, and good vibes.</div>
+                    <a href="//jiwagroup.com/en/brand/detail/19/JanjiJiwaCulture" class="btn-detail">SEE DETAIL</a>
+                </div>    </div>
+</div>
+
+<script>
+    new Splide('#slide_galery', {
+        fixedWidth: '588px',
+        type: 'loop',
+        padding: {
+            right: '650px',
+        },
+        focus: 'center',
+        pagination: false,
+        trimSpace: false,
+        classes: {
+            arrows: 'splide__arrows your-class-arrows',
+            arrow: 'splide__arrow your-class-arrow',
+            prev: 'splide__arrow--prev your-class-prev',
+            next: 'splide__arrow--next your-class-next',
+        },
+        breakpoints: {
+            640: {
+                focus: 'center',
+                perPage: 1,
+                fixedWidth: '70%',
+                padding: {
+                    right: '120px',
+                },
+            },
+        }
+    }).mount();
+
+    new Splide('#slide_deal', {
+        fixedWidth: '700px',
+        type: 'loop',
+        padding: {
+            right: '440px',
+        },
+        focus: 'center',
+        pagination: false,
+        trimSpace: false,
+        classes: {
+            arrows: 'splide__arrows your-class-arrows',
+            arrow: 'splide__arrow your-class-arrow',
+            prev: 'splide__arrow--prev your-class-prev',
+            next: 'splide__arrow--next your-class-next',
+        },
+        breakpoints: {
+            640: {
+                focus: 'center',
+                perPage: 1,
+                fixedWidth: '90%',
+                padding: {
+                    right: '50px',
+                },
+            },
+        }
+    }).mount();
+</script>
+
+<link rel="stylesheet" type="text/css"
+    href="//jiwagroup.com/assets/css/jquery.fancybox.min.css">
+<script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+<script
+    src="//jiwagroup.com/assets/js/jquery.fancybox.min.js">
+</script><div class="clearfix"></div>
+
+<footer id="footer">
+	<div class="container">
+		<div class="row-flex box-sizing row-pd">
+			<div class="col5 mcol12">
+				<a href="//jiwagroup.com/">
+					<img src="//jiwagroup.com/assets/img/Jiwa-Group-Logo_JJ-PURPLE.png"
+						alt="" class="logo">
+				</a>
+				<div class="desc">
+					PT Luna Boga Narayan				</div>
+				<div class="contact">
+					<strong>Contact Us</strong>
+					<div class="row-flex box-sizing row-nopd align-items-center">
+						<div class="col6 mcol12">
+							<div class="row-flex">
+								<img src="//jiwagroup.com/assets/img/mail.png"
+									class="icon">
+								<div><a href="mailto:info@jiwagroup.com"
+										class="link-grey">info@jiwagroup.com</a>
+								</div>
+							</div>
+						</div>
+						
+					</div>
+					<div class="row-flex box-sizing row-nopd align-items-center">
+						<div class="col6 mcol12">
+							<div class="row-flex">
+								<img src="//jiwagroup.com/assets/img/location.png"
+									class="icon">
+								<div>Jl. Kedoya Raya No.2 Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11520
+								</div>
+							</div>
+						</div>
+					</div>
+					<br>
+					<div class="row-flex box-sizing row-pd align-items-center">
+						<div class="col4 mcol12">
+							<strong>Follow us on</strong>
+						</div>
+						<div class="col4 mcol6">
+							<a href="https://www.youtube.com/c/JiwaGroup/about" target="_blank" class="btn-more btn-more-inline btn-more-icon">
+									<img src="//jiwagroup.com/assets/img/icon-yt.svg" alt="">
+									Youtube
+								</a>						</div>
+						<div class="col4 mcol6">
+							<a href="https://www.instagram.com/lifeatjanjijiwa/" target="_blank" class="btn-more btn-more-inline btn-more-icon">
+									<img src="//jiwagroup.com/assets/img/icon-ig.svg" alt="">
+									Instagram
+								</a>						</div>
+					</div>
+				</div>
+
+			</div>
+			<div class="col2 mcol6">
+				<div class="title-footer">BRAND				</div>
+				<div class="list-link">
+					<a href="//jiwagroup.com/en/brand/detail/19/JanjiJiwaCulture">Janji Jiwa Culture</a><a href="//jiwagroup.com/en/brand/detail/18/KopiSejutaJiwa">Kopi Sejuta Jiwa</a><a href="//jiwagroup.com/en/brand/detail/1/JanjiJiwa">Janji Jiwa</a>				</div>
+			</div>
+			<!-- <div class="col2 mcol6"> -->
+				<!-- <div class="title-footer"> -->
+									<!-- </div> -->
+								<!-- <a> -->
+					<!-- <img> -->
+				<!-- </a> -->
+			<!-- </div> -->
+			<div class="col2 mcol12">
+				<div class="title-footer">JIWA+				</div>
+				<div><strong>Download Now</strong>
+				</div>
+				<a href="https://apps.apple.com/us/app/jiwa-by-kopi-janji-jiwa/id644405362https://apps.apple.com/us/app/jiwa-by-kopi-janji-jiwa/id6444053621"
+					class="app mcol5 " target="_blank"><img
+						src="//jiwagroup.com/assets/img/app-apple.png"
+						alt=""></a>
+				<a href="https://play.google.com/store/apps/details?id=com.jiwa.jiwagroup"
+					class="app mcol5" target="_blank"><img
+						src="//jiwagroup.com/assets/img/app-google.png"
+						alt=""></a>
+			</div>
+			<div class="col3 mcol12">
+				<div class="title-footer">PARTNERSHIP				</div>
+				<div class="box-bottom">
+					Let's become partner and build the perfect product					<br>
+
+					<a href="//jiwagroup.com/en/partnership"
+						class="btn">Become A Partner</a>
+				</div>
+			</div>
+		</div>
+	</div>
+	<br>
+	<div class="clearfix"></div>
+	<div class="f-bottom">
+		© 2025 Jiwa Group. All rights reserved.
+	</div>
+</footer><script type="text/javascript"
+  src="//jiwagroup.com/assets/js/plugin.js"></script>
+<script type="text/javascript"
+  src="//jiwagroup.com/assets/js/jquery.plugin.min.js"></script>
+<script type="text/javascript"
+  src="//jiwagroup.com/assets/js/jquery.datepick.js"></script>
+<script type="text/javascript"
+  src="//jiwagroup.com/assets/js/controller.js?123"></script>
+<script type="text/javascript"
+  src="//jiwagroup.com/assets/js/selectize.min.js"></script>
+<script type="text/javascript"
+  src="//jiwagroup.com/assets/js/selectize.index.js"></script>
+<script type="text/javascript"
+  src="//jiwagroup.com/assets/js/slick.min.js"></script>
+<script>
+  $('.select_search').selectize();
+
+  $(document).on('ready', function() {
+    $("#slide_testi").slick({
+      infinite: true,
+      dots: false,
+      cssEase: 'linear',
+      nextArrow: '.next',
+      prevArrow: '.prev'
+    });
+
+    $("#slide_hero").slick({
+      infinite: true,
+      dots: true,
+      fade: false,
+      cssEase: 'linear',
+      autoplay: false,
+      prevArrow: false,
+      nextArrow: false
+    });
+    $(".slide_press").slick({
+      infinite: true,
+      dots: false,
+      fade: false,
+      cssEase: 'linear',
+      autoplay: false,
+      prevArrow: true,
+      nextArrow: true,
+      slidesToShow: 4,
+      slidesToScroll: 2
+    });
+  });
+</script>
+
+
+<script type="text/javascript" src="//jiwagroup.com/assets/js/aos.js">
+</script>
+<script>
+  AOS.init({
+    easing: 'ease-out-back',
+    duration: 1000
+  });
+</script>
+
+<script>
+  hljs.initHighlightingOnLoad();
+
+  $('.hero__scroll').on('click', function(e) {
+    $('html, body').animate({
+      scrollTop: $(window).height()
+    }, 1200);
+  });
+</script>
+
+
+<script>
+  function facebook(url, title, w, h) {
+    var left = (screen.width / 2) - (w / 2);
+    var top = (screen.height / 2) - (h / 2);
+    return window.open(url, title,
+      'toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=' +
+      w + ', height=' + h + ', top=' + top + ', left=' + left);
+  }
+</script>
+
+
+<!-- animate json -->
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script></body>
+
+</html><script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"0764f2e6bd384b25a2247062a8aa9631","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
